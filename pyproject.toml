@@ -1,0 +1,19 @@
+[build-system]
+requires=["setuptools>=61"]
+build-backend="setuptools.build_meta"
+
+[project]
+name="owasp-top10-finding-classifier"
+version="1.0.0"
+description="Classify web findings into OWASP Top 10 2021"
+readme="README.md"
+license={text="MIT"}
+authors=[{name="Sajid Hussain Raza", email="info@cyberlegends.org"}]
+requires-python=">=3.9"
+keywords=["owasp", "vapt", "web-security", "classification", "penetration-testing", "python"]
+
+[project.scripts]
+owasp-top10-finding-classifier="owasp_top10_finding_classifier.cli:main"
+
+[tool.setuptools.packages.find]
+where=["src"]
