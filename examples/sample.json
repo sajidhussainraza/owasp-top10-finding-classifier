@@ -1,0 +1,18 @@
+[
+  {
+    "id": "F1",
+    "title": "SQL injection in search parameter"
+  },
+  {
+    "id": "F2",
+    "title": "Broken access control allows IDOR on invoices"
+  },
+  {
+    "id": "F3",
+    "title": "Verbose error messages and directory listing enabled"
+  },
+  {
+    "id": "F4",
+    "title": "Weak password policy, no MFA on admin login"
+  }
+]
